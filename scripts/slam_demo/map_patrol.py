@@ -3,6 +3,8 @@
 import math, time, json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
+(ROOT / 'results/slam').mkdir(parents=True, exist_ok=True)
+(ROOT / 'maps').mkdir(exist_ok=True)
 import rospy
 from nav_msgs.msg import Odometry, OccupancyGrid
 from sensor_msgs.msg import LaserScan

@@ -3,6 +3,8 @@
 import json,time,math
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
+(ROOT / 'results/slam').mkdir(parents=True, exist_ok=True)
+(ROOT / 'maps').mkdir(exist_ok=True)
 import rospy,actionlib,tf
 from geometry_msgs.msg import PoseWithCovarianceStamped
 from move_base_msgs.msg import MoveBaseAction,MoveBaseGoal

@@ -3,6 +3,8 @@
 import math,time,json,subprocess
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
+(ROOT / 'results/slam').mkdir(parents=True, exist_ok=True)
+(ROOT / 'maps').mkdir(exist_ok=True)
 import rospy,actionlib,tf
 from nav_msgs.msg import OccupancyGrid
 from move_base_msgs.msg import MoveBaseAction,MoveBaseGoal

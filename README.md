@@ -10,7 +10,7 @@
 
 ```bash
 # 将 <仓库HTTPS地址> 替换为 Code 按钮中复制的地址
- git clone <仓库HTTPS地址> ~/taskNUAA
+git clone <仓库HTTPS地址> ~/taskNUAA
 cd ~/taskNUAA
 ```
 
