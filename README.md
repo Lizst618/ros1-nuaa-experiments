@@ -6,11 +6,10 @@
 
 ## 1. 克隆、安装、编译
 
-在 GitHub 页面点击 **Code → HTTPS**，复制本仓库地址：
+直接克隆本仓库：
 
 ```bash
-# 将 <仓库HTTPS地址> 替换为 Code 按钮中复制的地址
-git clone <仓库HTTPS地址> ~/taskNUAA
+git clone https://github.com/Lizst618/ros1-nuaa-experiments.git ~/taskNUAA
 cd ~/taskNUAA
 ```
 
