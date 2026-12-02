@@ -1,0 +1,16 @@
+/build/
+/devel/
+/install/
+/logs/
+/.catkin_workspace
+/src/CMakeLists.txt
+/results/
+/bagfiles/
+/references/
+*.bag
+*.bag.active
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/《机器人操作系统创新应用综合实验》指导书20261130.pdf

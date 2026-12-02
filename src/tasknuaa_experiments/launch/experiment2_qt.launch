@@ -1,0 +1,11 @@
+<launch>
+  <!-- Guide section 2.3: console, node graph, and turtle position curves. -->
+  <arg name="demo_motion" default="false"/>
+  <include file="$(find turtle_tf)/launch/turtle_tf_demo.launch"/>
+  <node pkg="rqt_console" type="rqt_console" name="experiment2_console" output="screen"/>
+  <node pkg="rqt_graph" type="rqt_graph" name="experiment2_graph" output="screen"/>
+  <node pkg="rqt_plot" type="rqt_plot" name="experiment2_plot"
+        args="--empty /turtle1/pose/x /turtle1/pose/y" output="screen"/>
+  <node if="$(arg demo_motion)" pkg="tasknuaa_experiments" type="turtle_curve_demo.py"
+        name="experiment2_curve_demo" output="screen"/>
+</launch>

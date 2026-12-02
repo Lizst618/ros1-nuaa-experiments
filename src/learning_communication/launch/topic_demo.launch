@@ -1,0 +1,4 @@
+<launch>
+  <node pkg="learning_communication" type="talker" name="talker" output="screen"/>
+  <node pkg="learning_communication" type="listener" name="listener" output="screen"/>
+</launch>

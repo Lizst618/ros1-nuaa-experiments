@@ -1,0 +1,4 @@
+<launch>
+  <node pkg="interactive_marker_tutorials" type="basic_controls" name="basic_controls" output="screen"/>
+  <node pkg="rviz" type="rviz" name="experiment2_rviz" args="-d $(find tasknuaa_experiments)/rviz/experiment2_markers.rviz" output="screen"/>
+</launch>
